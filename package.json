@@ -1,0 +1,28 @@
+{
+  "name": "wedding-card",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "homepage": "https://ashiqmohdparakkottil.github.io/wedding",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
+  },
+  "dependencies": {
+    "canvas-confetti": "^1.9.2",
+    "framer-motion": "^11.0.8",
+    "lucide-react": "^0.358.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.66",
+    "@types/react-dom": "^18.2.22",
+    "@vitejs/plugin-react": "^4.2.1",
+    "gh-pages": "^6.3.0",
+    "vite": "^5.2.2"
+  }
+}
